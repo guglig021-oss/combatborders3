@@ -1,0 +1,27 @@
+# CombatBorder Configuration
+
+# How long (seconds) a player stays in combat after being hit
+combat-duration: 15
+
+# Height of the glass wall barrier (blocks above ground)
+wall-height: 6
+
+# How often to check player positions (ticks, 1 = every tick)
+check-interval: 1
+
+# Message shown when blocked
+blocked-message: "&c&l⚔ You cannot enter a safe zone while in combat! &e(%time%s remaining)"
+
+# Message shown when trying to use ender pearl in combat near border
+pearl-blocked-message: "&c&l⚔ You cannot use Ender Pearls near safe zones while in combat!"
+
+# Worlds where CombatBorder is active (empty = all worlds)
+enabled-worlds: []
+
+# WorldGuard region names that are considered "safe" (no-pvp zones)
+# If WorldGuard is not installed, the plugin uses its own zone system
+worldguard-safe-flags: true
+
+# Manual safe zones (if not using WorldGuard)
+# Format: worldname:x1:y1:z1:x2:y2:z2
+safe-zones: []

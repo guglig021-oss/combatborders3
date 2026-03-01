@@ -1,0 +1,21 @@
+name: CombatBorder
+version: 1.0.0
+main: com.combatborder.CombatBorder
+api-version: 1.21
+description: Prevents players in combat from entering no-pvp zones with a glass wall barrier
+authors: [NexusMC]
+softdepend: [WorldGuard]
+
+commands:
+  combatborder:
+    description: CombatBorder admin commands
+    aliases: [cb]
+    permission: combatborder.admin
+
+permissions:
+  combatborder.admin:
+    description: Access to CombatBorder admin commands
+    default: op
+  combatborder.bypass:
+    description: Bypass the combat border
+    default: false
